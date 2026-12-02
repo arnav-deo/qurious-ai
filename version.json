@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 36,
-  "versionName": "2.5.36",
-  "downloadUrl": "https://github.com/arnav-deo/qurious-app/releases/download/v2.5.36/qurious-v2.5.36.apk",
-  "releaseNotes": "This update makes Qurious smarter and more reliable: image attachments now work correctly in every conversation, even when a question also needs current information, and the assistant, conversation history, navigation, settings, and computer-use features have all been tested and verified working across the app. Under the hood, the codebase has been cleaned up and stabilized throughout.\n",
+  "latestVersionCode": 37,
+  "versionName": "2.5.37",
+  "downloadUrl": "https://github.com/arnav-deo/qurious-app/releases/download/v2.5.37/qurious-v2.5.37.apk",
+  "releaseNotes": "This update makes Qurious feel more alive and capable. While the assistant works, the thinking indicator now mirrors the whimsical words cycling in chat \u2014 whichever one is on screen when the reply lands becomes the label in past tense with the real elapsed time, so \"Floating\u2026\" settles into \"Floated for 8s.\" Chats can now be pinned: long-press any conversation in history and it floats to the top, marked with a pin icon \u2014 on both Android and iPhone.\nImage generation is now available on iOS, matching Android \u2014 describe a picture and it creates it, and follow-up edits build on the last image. The glass appearance toggle on iPhone actually works now, updating live between Regular and Clear. We also squashed a few bugs: responses that could stall forever now fail gracefully with a retry, and the app icon displays properly on the home screen.\n",
   "isMandatory": false
 }
