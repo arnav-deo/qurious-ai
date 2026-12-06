@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 37,
-  "versionName": "2.5.37",
-  "downloadUrl": "https://github.com/arnav-deo/qurious-app/releases/download/v2.5.37/qurious-v2.5.37.apk",
-  "releaseNotes": "This update makes Qurious feel more alive and capable. While the assistant works, the thinking indicator now mirrors the whimsical words cycling in chat \u2014 whichever one is on screen when the reply lands becomes the label in past tense with the real elapsed time, so \"Floating\u2026\" settles into \"Floated for 8s.\" Chats can now be pinned: long-press any conversation in history and it floats to the top, marked with a pin icon \u2014 on both Android and iPhone.\nImage generation is now available on iOS, matching Android \u2014 describe a picture and it creates it, and follow-up edits build on the last image. The glass appearance toggle on iPhone actually works now, updating live between Regular and Clear. We also squashed a few bugs: responses that could stall forever now fail gracefully with a retry, and the app icon displays properly on the home screen.\n",
+  "latestVersionCode": 38,
+  "versionName": "2.5.38",
+  "downloadUrl": "https://github.com/arnav-deo/qurious-app/releases/download/v2.5.38/qurious-v2.5.38.apk",
+  "releaseNotes": "This update makes Qurious significantly more capable and reliable: reminders now persist through restarts and can reach you as a phone-style call with a spoken alert, the assistant asks for missing details instead of giving up, and a new computer-use engine lets it automate multi-step tasks across apps \u2014 watching the screen, tapping and typing, verifying each step, pausing for your approval before anything irreversible, and offering a one-tap undo afterward. It also learns unfamiliar apps in the background (never touching banking or password apps), remembers trip details like PNRs on-device to fill them into the right app, and consolidates memory overnight so responses stay personal \u2014 all while staying faster and more dependable in everyday use.\n",
   "isMandatory": false
 }
