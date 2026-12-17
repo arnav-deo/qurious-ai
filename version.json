@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 39,
-  "versionName": "2.5.39",
-  "downloadUrl": "https://github.com/arnav-deo/qurious-app/releases/download/v2.5.39/qurious-v2.5.39.apk",
+  "latestVersionCode": 40,
+  "versionName": "2.5.40",
+  "downloadUrl": "https://github.com/arnav-deo/qurious-app/releases/download/v2.5.40/qurious-v2.5.40.apk",
   "releaseNotes": "The updates focus on a more polished, consistent experience across supported platforms; more reliable interactive previews and recovery when something goes wrong; and dependable interface controls. They also strengthen safeguards for automated actions with a stop option, confirmation before sensitive steps, limits on rapid actions, and privacy-conscious saved progress. Expanded testing checks behavior across mobile and desktop environments, helping make the overall experience more reliable and safer to use.\n",
   "isMandatory": false
 }
