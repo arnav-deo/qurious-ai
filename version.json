@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 41,
-  "versionName": "2.5.41",
-  "downloadUrl": "https://github.com/arnav-deo/qurious-app/releases/download/v2.5.41/qurious-v2.5.41.apk",
-  "releaseNotes": "Chat persistence - New messages are now correctly written to storage and survive app force-stops and relaunches. Verified end-to-end: a test message sent through the app persisted after the app was restarted.\nDaily rotating quick-action buttons - Three fresh suggestion chips appear above the prompt bar each calendar day. They're drawn from a pool of ~60 items, never repeat until the full cycle completes, and their shown state is persisted locally so they rotate day-to-day.\nVoice computer-use actions - Spoken requests like \"open settings,\" \"connect WiFi,\" \"pair Bluetooth,\" or \"turn on X\" now route directly to device actions so the assistant can act on the device immediately instead of giving a chat response.\nMulti-step device actions - Added WiFi connect, Bluetooth connect, and return-to-app actions, allowing the assistant to operate system settings and bring the user back to the app.\nLive-mode screen - Restored the live-mode screen with orb animation, camera toggle, and status indicators.",
+  "latestVersionCode": 42,
+  "versionName": "2.5.42",
+  "downloadUrl": "https://github.com/arnav-deo/qurious-app/releases/download/v2.5.42/qurious-v2.5.42.apk",
+  "releaseNotes": "last major change of this year so no change logs. Merry Christmas and a happy new year\n",
   "isMandatory": false
 }
