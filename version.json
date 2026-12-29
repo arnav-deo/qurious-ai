@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 46,
-  "versionName": "2.5.46",
-  "downloadUrl": "https://github.com/arnav-deo/qurious-app/releases/download/v2.5.46/qurious-v2.5.46.apk",
-  "releaseNotes": "minor bug fix\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\n",
+  "latestVersionCode": 57,
+  "versionName": "2.5.57",
+  "downloadUrl": "https://github.com/arnav-deo/qurious-app/releases/download/v2.5.57/qurious-v2.5.57.apk",
+  "releaseNotes": "minor bug fixes\n",
   "isMandatory": false
 }
